@@ -13,10 +13,12 @@
             <a href="{{ route('home') }}" class="brand-logo">RITUAL</a>
             <ul class="nav-links">
 
-                <li><x-nav-link route="boxes.index">Box</x-nav-link></li>
-                <li><x-nav-link route="posts.index"> Blog</x-nav-link></li>
-                <li><x-nav-link route="admin.posts.index">Admin</x-nav-link></li>
-                
+                <li class="nav-item"><x-nav-link route="boxes.index">Box</x-nav-link></li>
+                <li class="nav-item"><x-nav-link route="posts.index"> Blog</x-nav-link></li>
+                <li class="nav-item"><x-nav-link route="admin.posts.index">Admin</x-nav-link></li>
+                <li class="nav-item"><x-nav-link route="auth.login">Iniciar sesión</x-nav-link></li>
+                <li class="nav-item"><x-nav-link route="auth.logout">Cerrar sesión</x-nav-link></li>
+
             </ul>
         </nav>
     </header>

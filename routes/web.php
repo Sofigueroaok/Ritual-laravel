@@ -8,6 +8,11 @@ use Illuminate\Support\Facades\Route;
 // Ruta principal con su nombre 'home'
 Route::get('/', [HomeController::class, 'index'])->name('home');
 
+//Rutas de Login y Logout
+Route::get ('iniciar-sesion', [\App\Http\Controllers\AuthController::class, 'login'])->name('auth.login');
+Route::post('iniciar-sesion', [\App\Http\Controllers\AuthController::class, 'authenticate'])->name('auth.authenticate');
+Route::post('cerrar-sesion', [\App\Http\Controllers\AuthController::class, 'logout'])->name('auth.logout');
+
 // Rutas de Boxes
 Route::get('/boxes', [BoxesController::class, 'index'])->name('boxes.index');
 Route::get('/boxes/{id}', [BoxesController::class, 'show'])->whereNumber('id')->name('boxes.show');

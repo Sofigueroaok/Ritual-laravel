@@ -1,14 +1,8 @@
-/* ==========================================================================
-   RITUAL — Sistema de Diseño (Estética Glassmorphic Ciruela & Lavanda Suave)
-   Ubicación: public/css/app.css
-   ========================================================================== */
-
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
 
 /* 1. DESIGN TOKENS
    -------------------------------------------------------------------------- */
 :root {
-    /* Degradado principal del fondo (inspirado en la pantalla) */
     --bg-gradient-top: #463554;          /* Ciruela empolvado profundo */
     --bg-gradient-mid: #5E506B;          /* Malva medio */
     --bg-gradient-bottom: #7E7588;       /* Lavanda grisáceo suave */
@@ -28,16 +22,16 @@
 
     /* Textos */
     --text-on-dark: #FFFFFF;
-    --text-on-dark-muted: rgba(255, 255, 255, 0.78);
+    --text-on-dark-muted: #ffffffc7;
     --text-dark: #251B2E;
     --text-muted: #7C7087;
 
     /* Bordes y sombras */
-    --border-glass: rgba(255, 255, 255, 0.28);
-    --border-light: rgba(61, 43, 76, 0.08);
-    --shadow-card: 0 12px 28px rgba(28, 18, 38, 0.16);
-    --shadow-pill: 0 6px 16px rgba(37, 27, 46, 0.22);
-    --shadow-glass: 0 8px 32px rgba(25, 16, 34, 0.25);
+    --border-glass: #ffffff47;
+    --border-light: #3d2b4c14;
+    --shadow-card: 0 12px 28px #1c122629;
+    --shadow-pill: 0 6px 16px #251b2e38;
+    --shadow-glass: 0 8px 32px #19102240;
 
     /* Radios (esquinas redondeadas características de la UI) */
     --radius-sm: 12px;
@@ -137,7 +131,7 @@ main {
     margin-bottom: 3rem;
 }
 
-/* 5. HEADER & NAVEGACIÓN GLASSMORPHIC
+/* 5. HEADER & NAVBAR
    -------------------------------------------------------------------------- */
 .site-header {
     background: rgba(70, 53, 84, 0.72);
@@ -202,7 +196,7 @@ main {
     box-shadow: var(--shadow-pill);
 }
 
-/* 6. BUSCADOR & PÍLDORAS DE CATEGORÍA (Estilo UI móvil)
+/* 6. BUSCADOR 
    -------------------------------------------------------------------------- */
 .search-bar-glass {
     display: flex;
@@ -273,7 +267,7 @@ main {
     box-shadow: var(--shadow-pill);
 }
 
-/* 7. HERO / BANNER DESTACADO ("Moon Veil" pastel lila-durazno)
+/* 7. HERO / BANNER DESTACADO 
    -------------------------------------------------------------------------- */
 .hero-ritual {
     background: var(--banner-gradient);
@@ -511,25 +505,29 @@ main {
     color: var(--text-on-dark);
 }
 
-/* 10. FORMULARIOS, ALERTAS FLASH & TABLAS ADMIN (ABM)
+/* 10. FORMULARIOS, ALERTAS FLASH & TABLAS ADMIN 
    -------------------------------------------------------------------------- */
 .form-group {
-    margin-bottom: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 0.875rem;
 }
 
 .form-label {
-    display: block;
+    display: flex;
     font-size: 0.8rem;
     font-weight: 600;
-    letter-spacing: 0.06em;
     text-transform: uppercase;
-    color: var(--color-plum-deep);
+    color: var(--color-sage-tint);
     margin-bottom: 0.4rem;
+
 }
 
 .form-control {
     width: 100%;
-    padding: 0.75rem 1rem;
+    max-width: 37.5rem;
+    margin: 1rem;
+    padding: 1rem;
     font-family: var(--font-sans);
     font-size: 0.92rem;
     color: var(--text-dark);
@@ -629,7 +627,7 @@ textarea.form-control {
     font-size: 0.84rem;
 }
 
-/* 12. RESPONSIVE (Mobile & Tablet)
+/* 12. RESPONSIVE 
    -------------------------------------------------------------------------- */
 @media (max-width: 768px) {
     .navbar {

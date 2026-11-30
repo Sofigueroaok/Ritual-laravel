@@ -4,106 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RITUAL — Cosmetica Natural</title>
-    <style>
-        :root {
-            --bg-dark: #130d1d;        /* Violeta noche profundo */
-            --card-bg: #1e152d;        /* Amatista oscuro */
-            --violet-accent: #9d65ff;  /* Violeta místico */
-            --green-sage: #4e8c6f;     /* Verde bosque / salvia */
-            --green-glow: #73c69d;     /* Verde hierba claro */
-            --text-light: #f3eef8;
-            --text-muted: #b8adc9;
-        }
 
-        body {
-            margin: 0;
-            font-family: 'Georgia', serif;
-            background-color: var(--bg-dark);
-            color: var(--text-light);
-        }
-
-        header {
-            background: linear-gradient(135deg, #1b112c 0%, #152922 100%);
-            border-bottom: 1px solid var(--green-sage);
-            padding: 3rem 1.5rem;
-            text-align: center;
-        }
-
-        header h1 {
-            margin: 0;
-            font-size: 2.8rem;
-            letter-spacing: 6px;
-            color: var(--violet-accent);
-        }
-
-        header p {
-            color: var(--green-glow);
-            font-style: italic;
-            margin-top: 0.5rem;
-        }
-
-        .container {
-            max-width: 1050px;
-            margin: 3rem auto;
-            padding: 0 1.5rem;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 1.8rem;
-        }
-
-        .card {
-            background-color: var(--card-bg);
-            border: 1px solid rgba(157, 101, 255, 0.25);
-            border-top: 3px solid var(--green-sage);
-            border-radius: 12px;
-            padding: 1.8rem;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .badge {
-            display: inline-block;
-            background-color: rgba(78, 140, 111, 0.2);
-            color: var(--green-glow);
-            border: 1px solid var(--green-sage);
-            padding: 0.25rem 0.7rem;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-family: sans-serif;
-            margin-bottom: 1rem;
-            width: fit-content;
-        }
-
-        .card h2 {
-            margin: 0 0 0.75rem 0;
-            font-size: 1.35rem;
-            color: var(--text-light);
-        }
-
-        .card p {
-            color: var(--text-muted);
-            line-height: 1.6;
-            font-size: 0.95rem;
-        }
-
-        .price {
-            font-size: 1.3rem;
-            font-weight: bold;
-            color: var(--violet-accent);
-            margin-top: 1.2rem;
-        }
-    </style>
 </head>
 <body>
 
 <x-layout>
     <x-slot:title>RITUAL — Cosmetica Natural</x-slot:title>
 
-    {{-- 1. Presentación real de la marca y propuesta --}}
+    {{-- 1. Presentación de la marca --}}
     <section class="card-ritual section" style="text-align: center; padding: 3rem 1.5rem;">
         <div>
             <span class="badge-category">Botánica & Autocuidado </span>
@@ -142,7 +50,7 @@
         </div>
     </section>
 
-    {{-- 3. Sección Blog / Novedades dinámicas desde BD --}}
+    {{-- 3. Sección Blog / Novedades --}}
     <section class="section">
         <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
             <h2>Novedades del Grimorio</h2>
