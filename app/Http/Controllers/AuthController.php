@@ -17,10 +17,12 @@ class AuthController extends Controller
         $credentials = $request->only(['email', 'password']);
 
         if (Auth::attempt($credentials)) {
+            $request->session()->regenerate();
+
             return redirect()
-            ->intended('/dashboard')
-            ->with('feedback.message', 'Sesión iniciada correctamente. Bienvenido, ' . Auth::user()->name . '!');
-        }
+                ->route('home')
+                ->with('feedback.message', 'Sesión iniciada con éxito. ¡Bienvenida a RITUAL!');
+}
 
         return redirect()
             ->back()

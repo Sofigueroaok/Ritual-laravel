@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Cinzel+Decorative&display=swap');
+
 /* 1. DESIGN TOKENS
    -------------------------------------------------------------------------- */
 :root {
@@ -15,7 +17,7 @@
     --banner-gradient: linear-gradient(125deg, #D5C8E8 0%, #DFD3EB 52%, #E8C7B7 100%);
 
     /* Acentos de marca */
-    --color-plum-deep: #3D2B4C;          /* Violeta oscuro (píldora activa / botones) */
+    --color-plum-deep: #3D2B4C;          /* Violeta oscuro (botones) */
     --color-plum-accent: #684D7E;        /* Violeta medio (iconos / hover) */
     --color-lavender-pill: #EFEAF5;      /* Fondo de etiquetas y chips */
     --color-sage-tint: #DCE6DA;          /* Verde botánico pastel (fondos de foto) */
@@ -153,6 +155,7 @@ main {
 }
 
 .brand-logo {
+    font-family: 'Cinzel Decorative', serif;
     font-size: 1.35rem;
     font-weight: 600;
     letter-spacing: 0.16em;
@@ -332,7 +335,6 @@ main {
     border-radius: var(--radius-lg);
     padding: 1.25rem;
     box-shadow: var(--shadow-card);
-    display: flex;
     flex-direction: column;
     justify-content: space-between;
     transition: transform var(--transition-base), box-shadow var(--transition-base);
@@ -386,6 +388,7 @@ main {
 }
 
 .card-ritual p {
+    overflow: hidden;
     color: var(--text-muted);
     font-size: 0.88rem;
     margin-bottom: 0.85rem;

@@ -12,14 +12,27 @@
         <nav class="navbar container">
             <a href="{{ route('home') }}" class="brand-logo">RITUAL</a>
             <ul class="nav-links">
+            <ul class="nav-item"><x-nav-link route="boxes.index">Box</x-nav-link></ul>
+            <ul class="nav-item"><x-nav-link route="posts.index">Blog</x-nav-link></ul>
 
-                <li class="nav-item"><x-nav-link route="boxes.index">Box</x-nav-link></li>
-                <li class="nav-item"><x-nav-link route="posts.index"> Blog</x-nav-link></li>
-                <li class="nav-item"><x-nav-link route="admin.posts.index">Admin</x-nav-link></li>
-                <li class="nav-item"><x-nav-link route="auth.login">Iniciar sesión</x-nav-link></li>
-                <li class="nav-item"><x-nav-link route="auth.logout">Cerrar sesión</x-nav-link></li>
+            @auth
+                <ul class="nav-item"><x-nav-link route="admin.posts.index">Admin</x-nav-link></ul>
+                <ul class="nav-item">
+                    <form action="{{ route('auth.logout') }}" method="POST" style="display: inline;">
+                        @csrf
+                        <button type="submit" class="nav-link" style="background: none; border: none; cursor: pointer; font: inherit; color: inherit;">
+                            {{ auth()->user()->email }} (Cerrar sesión)
+                        </button>
+                    </form>
+                </ul>
+            @endauth
 
-            </ul>
+            @guest
+                <ul class="nav-item"><x-nav-link route="auth.login">Iniciar sesión</x-nav-link></ul>
+            @endguest
+        </ul>
+
+        
         </nav>
     </header>
 

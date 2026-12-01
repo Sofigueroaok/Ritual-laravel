@@ -13,11 +13,11 @@ return Application::configure(basePath: dirname(__DIR__))
     )
 
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->redirectGuestsTo(function (Request $request) {
-        session()->flash('feedback.message', 'Tenés que iniciar sesión para acceder.');
+    $middleware->redirectGuestsTo(function (Request $request) {
+        session()->flash('feedback.message', 'Tenés que iniciar sesión para acceder al panel.');
         return route('auth.login');
-        });
-    })
+    });
+})
 
     ->withExceptions(function (Exceptions $exceptions): void {
         $exceptions->shouldRenderJsonWhen(
